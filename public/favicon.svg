@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Rounded square background -->
+  <rect width="64" height="64" rx="14" fill="#0ea5a4"/>
+  
+  <!-- Tooth shape in white -->
+  <path
+    d="M32 10
+       C28 10 22 12 20 17
+       C18 22 19 27 21 30
+       L22 34
+       L22 46
+       C22 48.2 23.8 50 26 50
+       C28.2 50 30 48.2 30 46
+       L30 40
+       C30 39.4 30.6 39 31.2 39
+       L32.8 39
+       C33.4 39 34 39.4 34 40
+       L34 46
+       C34 48.2 35.8 50 38 50
+       C40.2 50 42 48.2 42 46
+       L42 34
+       L43 30
+       C45 27 46 22 44 17
+       C42 12 36 10 32 10Z"
+    fill="white"
+    stroke="white"
+    stroke-width="0.5"
+    stroke-linejoin="round"
+  />
+  
+  <!-- Subtle shine highlight -->
+  <ellipse cx="26" cy="19" rx="3" ry="5" fill="rgba(255,255,255,0.25)" transform="rotate(-15 26 19)"/>
+</svg>
